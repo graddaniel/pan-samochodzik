@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A cinematic, scroll-controlled 3D automotive experience built with Three.js, GSAP, and Vite." />
+  <title>Velocity — Scroll Cinematic</title>
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+  <canvas id="webgl" aria-label="Scroll-controlled cinematic car animation"></canvas>
+
+  <div id="loader" class="loader" role="status" aria-live="polite">
+    <p class="loader__brand">VELOCITY</p>
+    <div class="loader__track"><span id="loader-progress"></span></div>
+    <p id="loader-label">Preparing the drive…</p>
+  </div>
+
+  <div class="hud" aria-hidden="true">
+    <span>VELOCITY / 01</span>
+    <span id="chapter-label">Hood detail</span>
+  </div>
+
+  <main>
+    <section class="chapter chapter--intro" data-chapter="Hood detail">
+      <div class="copy copy--bottom">
+        <p class="eyebrow">A new perspective</p>
+        <h1>Every journey<br />starts close.</h1>
+        <p>Scroll to lift the camera from the hood and reveal the machine.</p>
+      </div>
+      <div class="scroll-cue">Scroll to drive <span></span></div>
+    </section>
+
+    <section class="chapter" data-chapter="Full reveal">
+      <div class="copy copy--right">
+        <p class="eyebrow">Sculpted in motion</p>
+        <h2>The shape<br />comes alive.</h2>
+        <p>The camera rises and pulls back while reflections move across the bodywork.</p>
+      </div>
+    </section>
+
+    <section class="chapter" data-chapter="Rear profile">
+      <div class="copy copy--left">
+        <p class="eyebrow">Rear profile</p>
+        <h2>Designed to<br />leave an impression.</h2>
+        <p>A half orbit exposes the rear stance before the car prepares to depart.</p>
+      </div>
+    </section>
+
+    <section class="chapter" data-chapter="Departure">
+      <div class="copy copy--right">
+        <p class="eyebrow">Release</p>
+        <h2>From stillness<br />to speed.</h2>
+        <p>The garage opens, the lights come alive, and the car rolls into the city.</p>
+      </div>
+    </section>
+
+    <section class="chapter chapter--drive" data-chapter="City drive">
+      <div class="copy copy--left">
+        <p class="eyebrow">The open city</p>
+        <h2>Built for what<br />comes next.</h2>
+        <p>The camera settles into a dynamic chase position while the car follows the road ahead.</p>
+      </div>
+    </section>
+
+    <section class="chapter chapter--final" data-chapter="Final frame">
+      <div class="copy copy--bottom copy--final">
+        <p class="eyebrow">Velocity concept</p>
+        <h2>The road is<br />only the beginning.</h2>
+        <a href="#top" id="replay">Replay experience</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="grain" aria-hidden="true"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
